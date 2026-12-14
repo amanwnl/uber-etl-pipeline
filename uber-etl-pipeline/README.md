@@ -55,8 +55,16 @@ run_pipeline.py
 ```
 
 ## Results
-Add after your first run: rows processed, rows rejected, and 2 to 3 insights from `analysis_queries.sql`
-(for example peak hours, weekday vs weekend fares), plus screenshots of the Airflow DAG and any dashboard.
+First run: rows processed: 196629 rows in, 189630 valid, 6999 rejected. 
+1. Busiest hours:
+ 19th hour (11862 rides),18th hour (11375 rides),20th hour (11087 rides).
+2. Weekday vs. weekend:
+ Weekday : 135756(rides), total_fares(1537961.06), avg_fare(11.33), avg_distance_km(3.30)
+ Weekend : 53874(rides), total_fares(609478.38), avg_fare(11.31), avg_distance_km(3.48)
+3. Peak vs. off-peak performance:
+ Peak : 64728(rides), avg_fare(11.04), avg_fare_per_km(25.35)
+ Off-peak : 124902(rides), avg_fare(11.47), avg_fare_per_km(29.67)
+ 
 
 ## Possible extensions
 Power BI dashboard on the PostgreSQL warehouse, borough/zone dimension from coordinates, Docker Compose setup.
