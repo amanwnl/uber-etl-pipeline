@@ -1,0 +1,7 @@
+pyspark>=3.4
+pandas>=2.0
+pyarrow>=14.0
+SQLAlchemy>=2.0
+psycopg2-binary>=2.9
+# Airflow is installed separately, using the official constraints file:
+# https://airflow.apache.org/docs/apache-airflow/stable/installation/
